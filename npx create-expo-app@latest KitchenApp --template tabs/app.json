@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Kitchen",
+    "slug": "kitchen-smart-pantry",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "kitchen",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kitchen.smartpantry"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#10B981"
+      },
+      "package": "com.kitchen.smartpantry"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
